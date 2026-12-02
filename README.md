@@ -8,7 +8,7 @@ Curiosity and the desire to make complicated setups more accessible to a wider a
 <p align="center">
   <a href="https://mizius.com/the_jan_craft">
     <!-- kits:start -->
-    <img src="kits/paper.svg" alt="Paper"><img src="tiers/slot/LT1.svg" alt="LT1"><img src="kits/kotlin.svg" alt="Kotlin"><img src="tiers/slot/HT2.svg" alt="HT2"><br>
+    <img src="kits/paper.svg" alt="Paper"><img src="tiers/slot/HT1.svg" alt="HT1"><img src="kits/kotlin.svg" alt="Kotlin"><img src="tiers/slot/HT1.svg" alt="HT1"><br>
     <img src="kits/java.svg" alt="Java"><img src="tiers/slot/HT2.svg" alt="HT2"><img src="kits/javascript.svg" alt="JavaScript"><img src="tiers/slot/LT2.svg" alt="LT2"><br>
     <img src="kits/react.svg" alt="React"><img src="tiers/slot/MT3.svg" alt="MT3"><img src="kits/rust.svg" alt="Rust"><img src="tiers/slot/RMT3.svg" alt="RMT3"><br>
     <img src="kits/python.svg" alt="Python"><img src="tiers/slot/LT3.svg" alt="LT3"><img src="kits/typescript.svg" alt="TypeScript"><img src="tiers/slot/LT3.svg" alt="LT3"><br>
