@@ -7,10 +7,14 @@ Curiosity and the desire to make complicated setups more accessible to a wider a
 
 <p align="center">
   <a href="https://mizius.com/the_jan_craft">
-    <img src="kits/kotlin.svg" alt="kotlin"><img src="kits/java.svg" alt="java"><br>
-    <img src="kits/typescript.svg" alt="typescript"><img src="kits/react.svg" alt="react"><br>
-    <img src="kits/python.svg" alt="python"><img src="kits/javascript.svg" alt="javascript"><br>
-    <img src="kits/mongodb.svg" alt="mongodb"><img src="kits/c.svg" alt="c"><br>
+    <!-- kits:start -->
+    <img src="kits/paper.svg" alt="Paper LT1"><img src="kits/kotlin.svg" alt="Kotlin HT2"><br>
+    <img src="kits/java.svg" alt="Java HT2"><img src="kits/fabric.svg" alt="Fabric LT2"><br>
+    <img src="kits/javascript.svg" alt="JavaScript LT2"><img src="kits/react.svg" alt="React MT3"><br>
+    <img src="kits/rust.svg" alt="Rust RMT3"><img src="kits/python.svg" alt="Python LT3"><br>
+    <img src="kits/typescript.svg" alt="TypeScript LT3"><img src="kits/mongodb.svg" alt="MongoDB LT4"><br>
+    <img src="kits/c.svg" alt="C RLT4"><br>
+    <!-- kits:end -->
   </a>
   <a>
     <br><br>
