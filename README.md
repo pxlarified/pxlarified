@@ -7,7 +7,10 @@ Curiosity and the desire to make complicated setups more accessible to a wider a
 
 <p align="center">
   <a href="https://mizius.com/the_jan_craft">
-    <img src="https://skillicons.dev/icons?i=kotlin,java,javascript,typescript,react,python,mongo,c&theme=dark" />
+    <img src="kits/kotlin.svg" alt="kotlin"><img src="kits/java.svg" alt="java"><br>
+    <img src="kits/typescript.svg" alt="typescript"><img src="kits/react.svg" alt="react"><br>
+    <img src="kits/python.svg" alt="python"><img src="kits/javascript.svg" alt="javascript"><br>
+    <img src="kits/mongodb.svg" alt="mongodb"><img src="kits/c.svg" alt="c"><br>
   </a>
   <a>
     <br><br>
