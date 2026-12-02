@@ -58,10 +58,9 @@ ICONS["paper"]=({"o":"8B8B8B","w":"F0F0F0","s":"B5B5B5"},
 ["................","................","...oooooooooo...","...owwwwwwwwo...","...owsssssswo...","...owwwwwwwwo...",
  "...owssssswwo...","...owwwwwwwwo...","...owsssssswo...","...owwwwwwwwo...","...owssssswwo...","...owwwwwwwwo...",
  "...owwwwwwwwo...","...oooooooooo...","................","................"])
-ICONS["fabric"]=({"o":"38342A","f":"DBD0B4","s":"807A6A"},
-["................",".oooooooooooooo.",".offffffffffffo.",".ofsfsfsfsfsffo.",".offffffffffffo.",".ofsffffffffsfo.",
- ".offffffffffffo.",".ofsffffffffsfo.",".offffffffffffo.",".ofsffffffffsfo.",".offffffffffffo.",".ofsffffffffsfo.",
- ".ofsfsfsfsfsffo.",".offffffffffffo.",".oooooooooooooo.","................"])
+# Remake of the official Fabric logo (fabricmc.net), same palette.
+ICONS["fabric"]=({"a":"38342A","b":"DBD0B4","c":"C6BCA5","d":"BCB29C","e":"807A6D","f":"AEA694","g":"9A927E"},
+["................","........a.......",".......aba......",".......acba.....","......abadba....",".....acbbadba...","....abbcbbadaa..","...abbbbccdaea..","..abbcbbbddaa...",".afbbbccbda.....",".agfbbbdda......","..agfbbda.......","...agfda........","....agaa........",".....aa.........","................"])
 
 def icon(name, x=0, y=0, s=2):
     pal,grid=ICONS[name]; assert len(grid)==16 and all(len(r)==16 for r in grid),name
