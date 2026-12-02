@@ -8,11 +8,11 @@ Curiosity and the desire to make complicated setups more accessible to a wider a
 <p align="center">
   <a href="https://mizius.com/the_jan_craft">
     <!-- kits:start -->
-    <img src="kits/kotlin.svg" alt="Kotlin HT2"><img src="kits/java.svg" alt="Java HT2"><br>
-    <img src="kits/javascript.svg" alt="JavaScript LT2"><img src="kits/react.svg" alt="React MT3"><br>
-    <img src="kits/rust.svg" alt="Rust RMT3"><img src="kits/python.svg" alt="Python LT3"><br>
-    <img src="kits/typescript.svg" alt="TypeScript LT3"><img src="kits/mongodb.svg" alt="MongoDB LT4"><br>
-    <img src="kits/c.svg" alt="C RLT4"><br>
+    <img src="kits/paper.svg" alt="Paper LT1"><img src="kits/kotlin.svg" alt="Kotlin HT2"><br>
+    <img src="kits/java.svg" alt="Java HT2"><img src="kits/javascript.svg" alt="JavaScript LT2"><br>
+    <img src="kits/react.svg" alt="React MT3"><img src="kits/rust.svg" alt="Rust RMT3"><br>
+    <img src="kits/python.svg" alt="Python LT3"><img src="kits/typescript.svg" alt="TypeScript LT3"><br>
+    <img src="kits/mongodb.svg" alt="MongoDB LT4"><img src="kits/c.svg" alt="C RLT4"><br>
     <!-- kits:end -->
   </a>
   <a>

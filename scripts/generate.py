@@ -54,6 +54,10 @@ ICONS["rust"]=({"r":"CE422B","w":"F5E6DC"},
 ["................",".....r.rr.r.....","...rrrrrrrrrr...","..rrrrrrrrrrrr..",".rrrwwwwwwrrrrr.","rrrrwwwwwwwrrrrr",
  ".rrrwwrrrrwwrrr.","rrrrwwwwwwwrrrrr",".rrrwwwwwwrrrrr.","rrrrwwrrwwrrrrrr",".rrrwwrrrwwrrrr.","rrwwwwwrrwwwwrrr",
  "..rrrrrrrrrrrr..","...rrrrrrrrrr...",".....r.rr.r.....","................"])
+ICONS["paper"]=({"o":"8B8B8B","w":"F0F0F0","s":"B5B5B5"},
+["................","................","...oooooooooo...","...owwwwwwwwo...","...owsssssswo...","...owwwwwwwwo...",
+ "...owssssswwo...","...owwwwwwwwo...","...owsssssswo...","...owwwwwwwwo...","...owssssswwo...","...owwwwwwwwo...",
+ "...owwwwwwwwo...","...oooooooooo...","................","................"])
 def icon(name, x=0, y=0, s=2):
     pal,grid=ICONS[name]; assert len(grid)==16 and all(len(r)==16 for r in grid),name
     out=[]
@@ -69,7 +73,7 @@ for t in C:
 for n in ICONS:
     open(f"icons/{n}.svg","w").write(f'<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">{icon(n)}</svg>\n')
 # (icon, label, tier). Order here doesn't matter; kits are sorted best to worst below.
-KITS=[("kotlin","Kotlin","HT2"),("java","Java","HT2"),
+KITS=[("paper","Paper","LT1"),("kotlin","Kotlin","HT2"),("java","Java","HT2"),
       ("javascript","JavaScript","LT2"),("react","React","MT3"),("rust","Rust","RMT3"),("python","Python","LT3"),
       ("typescript","TypeScript","LT3"),("mongodb","MongoDB","LT4"),("c","C","RLT4")]
 ORDER=[f"{h}T{n}" for n in range(1,6) for h in "HML"]
