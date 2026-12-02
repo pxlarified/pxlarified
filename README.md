@@ -17,7 +17,7 @@ Curiosity and the desire to make complicated setups more accessible to a wider a
   </a>
   <a>
     <br><br>
-    ✉️ E-Mail | jan.kramer@mizius.com
+    ✉️ E-Mail | jan.kramer@mizius.com<br />
     🌐 Website | www.mizius.com
   </a>
 </p>
