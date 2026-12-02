@@ -54,10 +54,9 @@ ICONS["rust"]=({"r":"CE422B","w":"F5E6DC"},
 ["................",".....r.rr.r.....","...rrrrrrrrrr...","..rrrrrrrrrrrr..",".rrrwwwwwwrrrrr.","rrrrwwwwwwwrrrrr",
  ".rrrwwrrrrwwrrr.","rrrrwwwwwwwrrrrr",".rrrwwwwwwrrrrr.","rrrrwwrrwwrrrrrr",".rrrwwrrrwwrrrr.","rrwwwwwrrwwwwrrr",
  "..rrrrrrrrrrrr..","...rrrrrrrrrr...",".....r.rr.r.....","................"])
-ICONS["paper"]=({"o":"8B8B8B","w":"F0F0F0","s":"B5B5B5"},
-["................","................","...oooooooooo...","...owwwwwwwwo...","...owsssssswo...","...owwwwwwwwo...",
- "...owssssswwo...","...owwwwwwwwo...","...owsssssswo...","...owwwwwwwwo...","...owssssswwo...","...owwwwwwwwo...",
- "...owwwwwwwwo...","...oooooooooo...","................","................"])
+# Repixeled PaperMC logo (papermc.io favicon).
+ICONS["paper"]=({"y":"E3CB4C","g":"8DC04A","b":"4C8FD6","r":"E35A55","d":"444444","w":"F2F2F2","s":"BDBDBD"},
+["................",".....yybggr.....","...yybggrrrr....","..rdddddddddd...",".brddddddddwdr..","ybrddddddwwwdrg.","ybrddddwwwswdrgy","ybrdwwwwwswwdrgy","ybrdddwwswwddrgy",".brddddsswwddrgy",".brddddswwdddrg.","..rddddswddddrg.","...ddddddddddr..","....rrrggby.....",".....rggbby.....","................"])
 def icon(name, x=0, y=0, s=2):
     pal,grid=ICONS[name]; assert len(grid)==16 and all(len(r)==16 for r in grid),name
     out=[]
