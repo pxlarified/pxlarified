@@ -1,9 +1,9 @@
 ### 👋 Hello, I’m Jan,
-a developer and business owner who has a strong interest in servers, home networking, and technology.  I've developed and overseen high-performance servers over the years, accumulating extensive knowledge of community management, hosting, and scalable infrastructure.
+a developer and business founder with a strong interest in software development, infrastructure, and scaling. Over the years, I've worked on everything from Minecraft plugins and anticheats to hosting and managing large servers.
 
-I enjoy researching affordable hardware options, enhancing system performance, and imparting knowledge on how to operate dependable, safe systems at home.
+I enjoy figuring out how things work, improving existing systems, and finding ways to make things work that aren't supposed to.
 
-Curiosity and the desire to make complicated setups more accessible to a wider audience are the driving forces behind my projects (the mizius network and mizius bot hosting are two examples). I also occasionally construct and test servers purely for the purpose of experimenting and discovering new possibilities. 🧪<br><br>
+Most of my projects come from curiosity. I like experimenting with new technologies, working around their limitations, and seeing how far I can take an idea. 🧪<br><br>
 
 <p align="center">
   <a href="https://mizius.com/the_jan_craft">
