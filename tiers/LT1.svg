@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="24" viewBox="0 0 48 24" shape-rendering="crispEdges">
+  <rect width="48" height="24" fill="#000"/>
+  <rect x="2" y="2" width="44" height="20" fill="#BF942F"/>
+  <path d="M2 2h44v2H4v18H2z" fill="#fff" fill-opacity=".28"/>
+  <path d="M46 22H2v-2h42V2h2z" fill="#000" fill-opacity=".32"/>
+  <text x="24" y="16.5" text-anchor="middle" font-family="Minecraft, ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#1A1A1A">LT1</text>
+</svg>
