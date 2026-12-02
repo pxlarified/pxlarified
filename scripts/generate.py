@@ -69,6 +69,9 @@ def icon(name, x=0, y=0, s=2):
 
 for t in C:
     open(f"tiers/{t}.svg","w").write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{bw(t)}" height="24" viewBox="0 0 {bw(t)} 24">{STYLE}{badge(t)}</svg>\n')
+os.makedirs("tiers/slot",exist_ok=True)
+for t in C:
+    open(f"tiers/slot/{t}.svg","w").write(f'<svg xmlns="http://www.w3.org/2000/svg" width="76" height="56" viewBox="0 0 76 56">{STYLE}{badge(t,64-bw(t),16)}</svg>\n')
 for n in ICONS:
     open(f"icons/{n}.svg","w").write(f'<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">{icon(n)}</svg>\n')
 # (icon, label, tier). Order here doesn't matter; kits are sorted best to worst below.
@@ -80,10 +83,11 @@ def rank(t): return (ORDER.index(t.lstrip("R")) if t.startswith("R") else ORDER.
 KITS.sort(key=lambda k: rank(k[2]))
 for n,label,t in KITS:
     open(f"kits/{n}.svg","w").write(
-      f'<svg xmlns="http://www.w3.org/2000/svg" width="332" height="56" viewBox="0 0 332 56">{STYLE}{icon(n,12,12)}'
-      f'<text x="58" y="38" fill="#404040">{label}</text><text x="56" y="36" fill="#FFFFFF">{label}</text>{badge(t,320-bw(t),16)}</svg>\n')
+      f'<svg xmlns="http://www.w3.org/2000/svg" width="256" height="56" viewBox="0 0 256 56">{STYLE}{icon(n,12,12)}'
+      f'<text x="58" y="38" fill="#404040">{label}</text><text x="56" y="36" fill="#FFFFFF">{label}</text></svg>\n')
 
-rows="".join(f'    <img src="kits/{a[0]}.svg" alt="{a[1]} {a[2]}">'+(f'<img src="kits/{b[0]}.svg" alt="{b[1]} {b[2]}">' if b else '')+'<br>\n'
+kit=lambda k:f'<img src="kits/{k[0]}.svg" alt="{k[1]}"><img src="tiers/slot/{k[2]}.svg" alt="{k[2]}">'
+rows="".join(f'    {kit(a)}'+(kit(b) if b else '')+'<br>\n'
              for a,b in zip(KITS[::2], KITS[1::2]+[None]))
 r=open("README.md").read(); A,B="<!-- kits:start -->\n","<!-- kits:end -->"
 open("README.md","w").write(r[:r.index(A)+len(A)]+rows+"    "+r[r.index(B):])
