@@ -1,9 +1,7 @@
 ### 👋 Hello, I’m Jan,
-a developer and business founder with a strong interest in software development, infrastructure, and scaling. Over the years, I've worked on everything from Minecraft plugins and anticheats to hosting and managing large servers.
+A developer interested in software, infrastructure and scaling. Over the years, I've worked on everything from Minecraft plugins and anticheats to hosting and running large servers.
+I enjoy (and hate) figuring out how things work, scaling projects to hundreds of thousands of users, and finding ways to make things work that aren't supposed to work.
 
-I enjoy figuring out how things work, improving existing systems, and finding ways to make things work that aren't supposed to.
-
-Most of my projects come from curiosity. I like experimenting with new technologies, working around their limitations, and seeing how far I can take an idea. 🧪<br><br>
 
 <p align="center">
   <a href="https://mizius.com/the_jan_craft">
